@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-tool-server-toolkit"
+version = "1.0.0"
+description = "A Model Context Protocol inspired toolkit for registering typed tools, validating JSON-style inputs, dispatching calls, and returning structured errors."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Deepak Vemula"}]
+keywords = ["mcp", "model-context-protocol", "tool-calling", "agentic-ai", "python", "api-design"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+mcp-tool-server-toolkit = "mcp_toolkit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Deepak-vem/mcp-tool-server-toolkit"
+Repository = "https://github.com/Deepak-vem/mcp-tool-server-toolkit"
+Issues = "https://github.com/Deepak-vem/mcp-tool-server-toolkit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

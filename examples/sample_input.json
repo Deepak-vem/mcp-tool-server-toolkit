@@ -1,0 +1,9 @@
+{
+  "method": "tools/call",
+  "params": {
+    "name": "word_count",
+    "arguments": {
+      "text": "Agents need typed, validated tools."
+    }
+  }
+}
